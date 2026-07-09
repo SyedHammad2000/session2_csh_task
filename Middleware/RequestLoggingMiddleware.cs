@@ -16,7 +16,7 @@ public class RequestLoggingMiddleware
         var method = context.Request.Method;
         var path = context.Request.Path;
 
-        await _next(context); // move to next middleware
+        await _next(context); 
 
         stopwatch.Stop();
 
